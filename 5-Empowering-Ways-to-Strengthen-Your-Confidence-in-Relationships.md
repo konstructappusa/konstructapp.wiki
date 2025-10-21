@@ -1,4 +1,4 @@
-Confidence is the glue that holds every healthy relationship together. It shapes how we communicate, trust, and connect with others—especially in the world of dating and long-term partnerships. Whether you’re just starting a new relationship or looking to deepen an existing one, learning [text](https://www.konstructapp.com/build-yourself-up) is one of the most life-changing investments you can make in yourself. When you feel secure from within, your interactions become more authentic, positive, and fulfilling.
+Confidence is the glue that holds every healthy relationship together. It shapes how we communicate, trust, and connect with others—especially in the world of dating and long-term partnerships. Whether you’re just starting a new relationship or looking to deepen an existing one, learning [how to improve confidence in relationships](https://www.konstructapp.com/build-yourself-up) is one of the most life-changing investments you can make in yourself. When you feel secure from within, your interactions become more authentic, positive, and fulfilling.
 
 ### 1. Understand That Self-Worth Comes from Within
 
